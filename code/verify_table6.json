@@ -1,0 +1,97 @@
+{
+  "T0": {
+    "S_DC": 0.96,
+    "S_U": 0.9642,
+    "bridges": 12,
+    "added": null
+  },
+  "DC": {
+    "S_DC": 1.0,
+    "S_U": 0.9887,
+    "bridges": 7,
+    "added": [
+      [
+        "Jeddah",
+        "Taif"
+      ],
+      [
+        "NEOM",
+        "Yanbu"
+      ],
+      [
+        "Makkah",
+        "Yanbu"
+      ],
+      [
+        "Hofuf",
+        "Jubail"
+      ]
+    ]
+  },
+  "U": {
+    "S_DC": 0.9882,
+    "S_U": 0.9924,
+    "bridges": 6,
+    "added": [
+      [
+        "Jeddah",
+        "Taif"
+      ],
+      [
+        "Makkah",
+        "Yanbu"
+      ],
+      [
+        "Tabuk",
+        "Sakaka"
+      ],
+      [
+        "Hofuf",
+        "Jubail"
+      ]
+    ]
+  },
+  "DCU": {
+    "S_DC": 1.0,
+    "S_U": 0.9908,
+    "bridges": 6,
+    "added": [
+      [
+        "Jeddah",
+        "Taif"
+      ],
+      [
+        "Makkah",
+        "Yanbu"
+      ],
+      [
+        "NEOM",
+        "Sakaka"
+      ]
+    ]
+  },
+  "R": {
+    "S_DC": 0.9879,
+    "S_U": 0.9922,
+    "bridges": 6,
+    "added": [
+      [
+        "Taif",
+        "Yanbu"
+      ],
+      [
+        "Tabuk",
+        "Sakaka"
+      ],
+      [
+        "Hofuf",
+        "Jubail"
+      ]
+    ]
+  },
+  "T2_random_mean": {
+    "S_DC": 0.9757,
+    "S_U": 0.9808,
+    "bridges": 8.23
+  }
+}

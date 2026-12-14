@@ -1,0 +1,33 @@
+{
+ "beta=10%": {
+  "B": 852.16929855,
+  "added": [
+   "Jeddah-Taif",
+   "Makkah-Yanbu"
+  ],
+  "cs": 2,
+  "worst": 0.14272437475362956
+ },
+ "beta=20%": {
+  "B": 1704.3385971,
+  "added": [
+   "Jeddah-Taif",
+   "Makkah-Yanbu",
+   "NEOM-Sakaka"
+  ],
+  "cs": 0,
+  "worst": 0.14272437475362956
+ },
+ "beta=30%": {
+  "B": 2556.5078956499997,
+  "added": [
+   "Jeddah-Taif",
+   "Makkah-Yanbu",
+   "NEOM-Sakaka",
+   "Dammam-Kharj",
+   "Hofuf-Jubail"
+  ],
+  "cs": 0,
+  "worst": 0.14272437475362956
+ }
+}
